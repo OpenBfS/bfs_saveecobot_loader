@@ -8,7 +8,7 @@ applicationSuite: QGIS
 url: 'https://github.com/OpenBfS/bfs_saveecobot_loader.git'
 landingURL: 'https://plugins.qgis.org/plugins/saveecobot_loader/'
 releaseDate: '2026-12-15'
-softwareVersion: '1.10'
+softwareVersion: '1.11-SNAPSHOT'
 developmentStatus: stable
 softwareType: addon
 platforms:
