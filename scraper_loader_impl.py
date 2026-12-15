@@ -52,7 +52,7 @@ def run_scraper_loader(plugin):
         plugin.iface.messageBar().pushMessage(
             'SaveEcoBot loader error',
             "Couldn't load data from " + seburl.toString(),
-            level=Qgis.Critical,
+            level=Qgis.MessageLevel.Critical,
         )
         return None
 
